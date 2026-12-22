@@ -27,6 +27,3 @@
 ```
 
 I hope you are doing well.
-
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:grishmadev@proton.me) 
-[![Static Badge](https://img.shields.io/badge/Portfolio-red?style=flat)](https://portfolio.grishmadev.workers.dev)
